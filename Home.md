@@ -1,0 +1,13 @@
+ Welcome to the Memopad_Notepad or simply MapNotepad wiki!
+
+# Introduction
+
+
+Memopad, or MapPad is a notepad that allows you to write anything in a neat manner. To use it, do the following steps. 
+
+## Steps
+
+* Open Github and search AnonymousAmatuer/Memopad_Notepad        (you're here anyway)
+* Download my file. Open My file in any studio code editor (I use [Pycharm](https://www.jetbrains.com/pycharm/), VS Code can also be used).
+* Run it. If it shows an error, you've probably not installed tkinter (I think it works without you installing tkinter anyways)
+* Now you will get the notepad.
