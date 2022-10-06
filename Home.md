@@ -3,7 +3,9 @@
 # Introduction
 
 
-Memopad, or MapPad is a notepad that allows you to write anything in a neat manner. To use it, do the following steps. 
+Memopad, or MapPad is a notepad that allows you to write anything in a neat manner.
+![Logo](http://pascal.ortiz.free.fr/_images/logo_tkinter.png) 
+
 
 ## Steps
 
